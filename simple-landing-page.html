@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>example2</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.7-dist/bootstrap-5.3.7-dist/css/bootstrap.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-info p-1 sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <h4>Healix</h4>
+            </a>
+            <div class="collapse navbar-collapse" id="navbarNav" style="justify-content: flex-end;">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="container-fluid d-flex"style="background-image: url('./pic3.jpg'); color: white; background-size: cover; background-position: center; padding: 100px 0; height: 100vh;">
+        <section class="d-flex align-items-center w-100">
+                <div class=" container text-center">
+                <h1>Empower Your Health Journey</h1>
+                <p>Personalized coaching to help you achieve your wellness goals.</p>
+                <button class="btn btn-primary">Get Started</button>
+                </div>
+        </section>
+    </header>
+    <main>
+        <section class="text-center p-5 mb-5">
+            <h2 class="p-1">Our Services</h2>
+            <div class="d-flex p-3 gap-4">
+                <div class="container bg-light p-5 rounded-5 m-4">
+                    <h3>Nutrition Coaching</h3>
+                    <p>Customized meal plans and nutritional guidance for a healthier lifestyle.</p>
+                </div>
+                <div class="container bg-light p-5 rounded-5 m-4">
+                    <h3>Fitness Training</h3>
+                    <p>Tailored exercise programs designed to fit your goals and schedule.</p>
+                </div>
+                <div class="container bg-light p-5 rounded-5 m-4">
+                    <h3>Mental Wellness</h3>
+                    <p>Mindfulness and stress management coaching for a balanced mind.</p>
+                </div>
+            </div>
+        </section>
+        <section class="container d-flex gap-5 mb-5">
+            <div class="bg-light p-2 rounded-5 m-1">
+                <img src="./pic2.jpg" alt="Wellness Image" class="img-fluid rounded-5 mb-4">
+            </div>
+            <div class="bg-light p-2 rounded-5 m-1">
+                <h2>About Healix</h2>
+                <p>Healix is dedicated to guiding you on a Journey to better health.<br>Our expert coaches provide
+                    personalized support to help you <br> transform your lifestyle and achieve lasting wellness.</p>
+                <p>With years of experience in Nutrition, fitness, and mental <br> wellness, our team is committed to
+                    helping you reach your goals <br> with compassion and expertise.</p>
+                <br>
+                <br>
+                <button class="btn btn-light btn-outline-primary">Contact Us</button>
+            </div>
+        </section>
+        <section class="text-center mb-5">
+            <div id="textcarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <h2>What Our Clients Say</h2>
+                        <br>
+                        <p>"The nutrition advice was practical and easy to follow. I feel healthier and more
+                            energetic."<br>
+                            <strong>---Micheal T.</strong>
+                        </p>
+                    </div>
+                    <div class="carousel-item">
+                        <h2>What Our Clients Say</h2>
+                        <br>
+                        <p>"The mental wellness session helped me manage stress better than ever before."<br>
+                            <strong>---Linda M.</strong>
+                        </p>
+                    </div>
+                    <div class="carousel-item">
+                        <h2>What Our Clients Say</h2>
+                        <br>
+                        <p>"Healix coaching changed my life! I finally reached my fitness goals with their help."<br>
+                            <strong>---Sarah K.</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container bg-light p-4 rounded-5 mb-5">
+            <div class="text-center mb-4">
+                <h2>Get In Touch</h2>
+            </div>
+            <br>
+            <form method="post" action="#">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name*</label>
+                    <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email*</label>
+                    <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message*</label>
+                    <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+                <br>
+                <br>
+                <div class="d-flex justify-content-center align-items-center">
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="bg-primary text-white text-center p-1">
+            <p class="m-3">© 2025 Healix Health Coaching. All rights reserved</p>
+        </div>
+    </footer>
+<script src="./bootstrap-5.3.7-dist/bootstrap-5.3.7-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
